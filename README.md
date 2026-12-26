@@ -2,6 +2,16 @@
 
 A Flutter app for motorcycle riders. Riders sign up with their phone number, save their bike in a digital garage, and use a community space for rides.
 
+[Get it on Google Play](https://play.google.com/store/apps/details?id=com.drishtant.royalriders) · [Website](https://royal-riders-application-6f17c.web.app)
+
+## Screenshots
+
+| Ride chat | Group info | Garage | Marketplace item |
+|:---:|:---:|:---:|:---:|
+| <img src="https://royal-riders-application-6f17c.web.app/assets/screens/chat.jpg" width="200" alt="Ride group chat with meeting point and destination links"> | <img src="https://royal-riders-application-6f17c.web.app/assets/screens/group.jpg" width="200" alt="Group info with ride details and members"> | <img src="https://royal-riders-application-6f17c.web.app/assets/screens/garage.jpg" width="200" alt="Motorcycle screen with vehicle details and SOS button"> | <img src="https://royal-riders-application-6f17c.web.app/assets/screens/product.jpg" width="200" alt="Marketplace product details with a Get Quotation button"> |
+
+> These screenshots show the published app, with demo data. This repository holds an earlier version of the code, which is what the sections below describe.
+
 ## Features
 
 - **Phone sign-in:** OTP verification with Firebase Authentication
